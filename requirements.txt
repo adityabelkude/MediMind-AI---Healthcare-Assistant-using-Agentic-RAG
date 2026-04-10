@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────
+#  Healthcare Assistant – Agentic RAG
+#  requirements.txt
+# ─────────────────────────────────────────────
+
+# Core framework
+streamlit>=1.35.0
+
+# LangChain ecosystem
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-core>=0.2.0
+langgraph>=0.1.0
+
+# Ollama integration
+langchain-ollama>=0.1.0
+
+# Embeddings (fallback: sentence-transformers)
+sentence-transformers>=2.7.0
+
+# Vector store
+faiss-cpu>=1.8.0
+
+# Document loaders
+pypdf>=4.2.0
+unstructured>=0.14.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.7.0
+tiktoken>=0.7.0
